@@ -54,3 +54,8 @@ Vervolgens ben ik naar de site van prismic gegaan en heb ik daar ingelogd en heb
 
 <img src="https://github.com/Trisjan/your-tribe-for-life-profile-card/assets/74552944/f2495979-411b-462d-809c-786915ce860f" width="900px">
 
+### Sveltekit
+Om met de data te kunnen werken uit prismic heb ik het volgende toegepast:
+
+#### Slicemachine
+In de slicemachine heb i
