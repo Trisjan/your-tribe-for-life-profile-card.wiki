@@ -54,8 +54,38 @@ Vervolgens ben ik naar de site van prismic gegaan en heb ik daar ingelogd en heb
 
 <img src="https://github.com/Trisjan/your-tribe-for-life-profile-card/assets/74552944/f2495979-411b-462d-809c-786915ce860f" width="900px">
 
-### Sveltekit
+## Sveltekit
 Om met de data te kunnen werken uit prismic heb ik het volgende toegepast:
 
-#### Slicemachine
-In de slicemachine heb i
+### Slicemachine
+In de slicemachine heb ik fields aangemaakt en daar heb ik code snippets kunnen krijgen die ik alleen hoefde te implementeren in mijn code
+
+<img src="https://github.com/Trisjan/your-tribe-for-life-profile-card/assets/74552944/ff39a68b-eb6e-4ecb-a86d-cea6a61fdd9a" width="900px">
+
+Daarna heb ik dit in mijn code gezet
+
+``` html
+<section class="profile-card">
+	<section class="leftside">
+		<h1 class="leftside-top">
+			<PrismicRichText field={slice.primary.name} />
+		</h1>
+		<section class="leftside-middle">
+			<PrismicImage field={slice.primary.logo} class="logo" />
+		</section>
+		<section class="leftside-bottom">
+			<PrismicRichText field={slice.primary.info_student} />
+			<PrismicRichText field={slice.primary.info_opleiding} />
+			<PrismicRichText field={slice.primary.email} />
+			<section class="leftside-bottom-socials">
+				<PrismicLink field={slice.primary.github}><PrismicImage field={slice.primary.logo_github} /></PrismicLink>
+				<PrismicLink field={slice.primary.linkedin}><PrismicImage field={slice.primary.logo_linkedin} /></PrismicLink>
+				<PrismicLink field={slice.primary.instagram}><PrismicImage field={slice.primary.logo_insta} /></PrismicLink>
+			</section>
+		</section>
+	</section>
+	<section class="rightside">
+		<PrismicImage field={slice.primary.profile_picture} class="profilepicture"/>
+	</section>
+</section>
+```
