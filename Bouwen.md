@@ -4,13 +4,14 @@ Om prismic met sveltekit te kunnen laten draaien moest ik de volgende stappen on
 ## Prismic
 ### Repo aanmaken
 Op prismic moest ik een repository aanmaken.
-![image](https://github.com/Trisjan/your-tribe-for-life-profile-card/assets/74552944/0330e1f8-8aeb-4cba-a465-96f86f38e121)
 
-![image](https://github.com/Trisjan/your-tribe-for-life-profile-card/assets/74552944/0423fc5d-117f-4b7b-bf67-82f08fcba6a5)
+<img src="https://github.com/Trisjan/your-tribe-for-life-profile-card/assets/74552944/0330e1f8-8aeb-4cba-a465-96f86f38e121" width="900px">
 
-![image](https://github.com/Trisjan/your-tribe-for-life-profile-card/assets/74552944/d757580b-dbb1-4a3e-9d75-086ef38add4a)
+<img src="https://github.com/Trisjan/your-tribe-for-life-profile-card/assets/74552944/0423fc5d-117f-4b7b-bf67-82f08fcba6a5" width="900px">
 
-![image](https://github.com/Trisjan/your-tribe-for-life-profile-card/assets/74552944/d7b167cc-a453-4047-9630-a23d2ad7fe69)
+<img src="https://github.com/Trisjan/your-tribe-for-life-profile-card/assets/74552944/d757580b-dbb1-4a3e-9d75-086ef38add4a" width="900px">
+
+<img src="https://github.com/Trisjan/your-tribe-for-life-profile-card/assets/74552944/d7b167cc-a453-4047-9630-a23d2ad7fe69" width="900px">
 
 ### Repo lokaal draaien
 De repo moet je lokaal laten draaien dus daarvoor liet primic mij het volgende doen.
@@ -20,3 +21,36 @@ De repo moet je lokaal laten draaien dus daarvoor liet primic mij het volgende d
 
 <img src="https://github.com/Trisjan/your-tribe-for-life-profile-card/assets/74552944/a8739543-4dbf-4ee1-8941-af23ee3f5816" width="200px">
 <img src="https://github.com/Trisjan/your-tribe-for-life-profile-card/assets/74552944/8a6eefc3-8836-4994-811b-afbdd9b7a0ca" width="200px">
+
+Wat ik dus deed was het volgende:
+Ik runde deze commands in mijn terminal lokaal in vs code in de repo.
+```
+npx @slicemachine/init@latest --repository visitekaartjee --starter sveltekit-starter-prismic-minimal
+```
+
+```
+cd profile-card
+```
+
+```
+npm install
+```
+
+
+```
+npm run dev
+```
+
+### Repository inrichten
+Ik heb eerst een slice aangemaakt waarin ik content kan toevoegen.
+
+<img src="https://github.com/Trisjan/your-tribe-for-life-profile-card/assets/74552944/4e01cd7e-2859-4ec0-b743-110929d869cc" width="900px">
+
+Daarna heb ik in de slice fields aangemaakt zodat ik in prismic daarna data kan toevoegen
+
+<img src="https://github.com/Trisjan/your-tribe-for-life-profile-card/assets/74552944/b148d0cc-c9f7-4056-b071-0f2a1227033a" width="900px">
+
+Vervolgens ben ik naar de site van prismic gegaan en heb ik daar ingelogd en heb ik in de repository data toegevoegd.
+
+<img src="https://github.com/Trisjan/your-tribe-for-life-profile-card/assets/74552944/f2495979-411b-462d-809c-786915ce860f" width="900px">
+
